@@ -1,4 +1,5 @@
-# He Prabhu
+# jap counter
+
 
 Responsive devotional Naam Jap web app with React + Vite frontend and Express + MySQL backend.
 
